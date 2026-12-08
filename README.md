@@ -1,4 +1,4 @@
-# Nigerian-retail-sales-analysis
+# Nigeria Retail Sales Analysis
 
 ![Dashboard](dashboard.png)
 
@@ -41,13 +41,13 @@ I inspected the dataset to understand the business questions, then checked it fo
 
 ## SQL analysis
 
-I created a database called `NIGERIAN_RETAIL_SALES_data`, imported the cleaned data and wrote queries to answer each business question. The queries are in the [sql](sql) folder.
+I created a database called `NIGERIA_SALES_data`, imported the cleaned data and wrote queries to answer each business question. All the queries are in [nigeria_sales_data.sql](nigeria_sales_data.sql).
 
 ## Dashboard
 
 I built a one-page Power BI dashboard with sales, profit, margin and transaction totals, filters for business type, product category and state, and charts for monthly sales, sales by state, sales by product, profit by business type, margin by business type and stockouts by product category.
 
-The Power BI file and a PDF copy of the report are in the [powerbi](powerbi) folder.
+[Download the Power BI file](nigerian%20retail%20sales%20powerbi.pbix) | [View the PDF report](nigerian_retail_sales_REPORT_2.pdf)
 
 ## Findings
 
