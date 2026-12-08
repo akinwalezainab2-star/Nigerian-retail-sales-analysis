@@ -149,13 +149,14 @@ Margins by business type are in finding 3. By product, margins range from 22.1% 
 
 ## Project files
 
-| Folder | What is inside |
+| File | What it is |
 | --- | --- |
-| [data](data) | The cleaned dataset |
-| [sql](sql) | SQL queries |
-| [excel](excel) | Excel workbook with PivotTables |
-| [powerbi](powerbi) | Power BI file and PDF report |
-| [images](images) | Dashboard picture |
+| [nigeria_sales_data.sql](nigeria_sales_data.sql) | SQL queries |
+| [nigerian_retail_sales_dataset.csv](nigerian_retail_sales_dataset.csv) | The cleaned dataset (CSV) |
+| [nigerian_retail_sales_dataset.xlsx](nigerian_retail_sales_dataset.xlsx) | Excel workbook with PivotTables |
+| [nigerian retail sales powerbi.pbix](nigerian%20retail%20sales%20powerbi.pbix) | Power BI dashboard file |
+| [nigerian_retail_sales_REPORT_2.pdf](nigerian_retail_sales_REPORT_2.pdf) | PDF copy of the dashboard |
+| [dashboard.png](dashboard.png) | Dashboard picture |
 
 ## About me
 
